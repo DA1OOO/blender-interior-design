@@ -8,7 +8,8 @@ os.chdir(Path(__file__).resolve().parents[1])
 def git(*args, data=None):
     return check_output(['git', *args], input=data, text=True).strip()
 
-files = ['SKILL.md','agents/openai.yaml','assets/brief.md','examples/dining.json',
+files = ['SKILL.md','references/workflow.md','references/sourcing.md',
+         'scripts/catalog.py','scripts/sample.py','agents/openai.yaml','assets/brief.md','examples/dining.json',
          'references/blender.md','references/design.md','references/survey.md','references/tools.md',
          'scripts/kit.py','scripts/layout.py','scripts/plan_svg.py','scripts/studio.py']
 names = git('ls-tree','--name-only','main').splitlines()

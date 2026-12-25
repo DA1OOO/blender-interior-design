@@ -2,6 +2,8 @@
 
 The sample uses a table, a chair and a counter. Its dimensions are fictional and independent of the apartment on the front page.
 
+For an apartment project, start with the [full workflow](../references/workflow.md). For third-party models, see [catalog search, download and Blender import](../references/sourcing.md).
+
 ## Command-line installation
 
 Run the following command from a terminal with Codex installed.

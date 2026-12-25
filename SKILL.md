@@ -1,12 +1,14 @@
 ---
 name: blender-interior-design
 license: GPL-3.0-or-later
-description: "Use for interior design, reading floor plans, preparing site surveys, comparing room layouts, checking furniture fit and creating editable Blender interiors or renders. Use a general Blender workflow for unrelated product modeling or animation."
+description: "Use for interior design, reading floor plans, preparing site surveys, comparing room layouts, checking furniture fit, sourcing third-party furniture models, materials and HDRIs, and creating editable Blender interiors or renders. Use a general Blender workflow for unrelated product modeling or animation."
 ---
 
 # Blender Interior Design
 
 Start with the decision the user needs to make. A printable survey sheet, a furniture recommendation or a material comparison can stand on its own. Use Blender when the user requests it or when the deliverable needs 3D geometry.
+
+For a full project, follow [From a floor plan to a reusable interior](references/workflow.md). For a single step, use the relevant guide below. When sourcing assets, follow [Asset sourcing](references/sourcing.md) and use the catalog and sample tools where appropriate. Keep measured facts separate from recommendations and preview geometry.
 
 ## Establish the constraints
 
@@ -21,6 +23,7 @@ Start with the decision the user needs to make. A printable survey sheet, a furn
 | --- | --- |
 | Interpret a plan, produce a survey sheet or resolve conflicting dimensions | [Survey and measurements](references/survey.md) |
 | Compare layouts, movement, fittings, furniture and finishes | [Space planning](references/design.md) |
+| Find, download, inspect and customize furniture or source textures and HDRIs | [Asset sourcing](references/sourcing.md) |
 | Build or revise an editable scene, render matching views and verify saved geometry | [Blender workflow](references/blender.md) |
 | Measure box clearances, draw SVG plans or build simple 3D studies | [Tools and input format](references/tools.md) |
 | Carry decisions across sessions | Copy relevant fields from the [project brief](assets/brief.md) into the project workspace |
