@@ -1,5 +1,6 @@
 ---
 name: blender-interior-design
+license: GPL-3.0-or-later
 description: "Use for interior design, reading floor plans, preparing site surveys, comparing room layouts, checking furniture fit and creating editable Blender interiors or renders. Use a general Blender workflow for unrelated product modeling or animation."
 ---
 

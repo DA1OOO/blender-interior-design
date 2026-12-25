@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Top view of a rectangular blocking model. Coordinates supplied in mm."""
 from html import escape
 from pathlib import Path

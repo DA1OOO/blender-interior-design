@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Inspect or render a Blender shot without changing its .blend. Python 3.9+."""
 import argparse
 import hashlib
