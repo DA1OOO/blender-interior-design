@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Interior Design"
+  short_description: "Plan rooms, check clearances and build editable Blender scenes"
+  default_prompt: "Use $blender-interior-design to compare layouts for my floor plan, explain the tradeoffs and flag dimensions I need to verify."

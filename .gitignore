@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.blend*
+*.log
+*.verified.json
+take.json
+plan.json
+report.json
+/views/
+/models/
+/preview/
