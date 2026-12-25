@@ -19,6 +19,21 @@ Keep only relevant sections. Use room identifiers and relative file paths.
 | Option or version | Change | State | Method and result | Still to verify |
 | --- | --- | --- | --- | --- |
 
+## Furniture schedule
+
+| Object ID | Placement and orientation | Available envelope | Operating clearance | Actual dimensions | Limiting feature |
+| --- | --- | --- | --- | --- | --- |
+
+## Asset register
+
+| Asset and author | Source and terms | Format and relative path | Changes and instances | Fit and dependencies |
+| --- | --- | --- | --- | --- |
+
+## View set
+
+| View ID | Camera and framing | Lighting and exposure | Affected by | Output |
+| --- | --- | --- | --- | --- |
+
 ## Handoff
 
 - Selected option, rationale and unresolved conflicts
