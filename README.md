@@ -27,3 +27,7 @@ Start a new session and attach your floor plan. The 2D tools require Python 3.9+
 > Use $blender-interior-design to compare two layouts. Keep the table as drawn in the first and rotate it 90 degrees in the second. In each layout, pull the chair nearest the kitchen back 40 cm. Mark the gap between the chair back and the counter. Show both plans at the same scale and tell me which missing dimensions I need to measure.
 
 [Try the sample without a floor plan](docs/guide.md) · [From site measurements to furniture](docs/project.md) · [Skill instructions](SKILL.md)
+
+## License
+
+[GPL-3.0-or-later](LICENSE) covers the code, skill instructions, documentation text and example data. Gallery images are excluded. See [NOTICE](NOTICE).

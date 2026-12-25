@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Synthetic geometry only. Run with python3 -B -m unittest discover -s tests."""
 import json
 from pathlib import Path

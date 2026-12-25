@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Rebuild the local skill branch from committed, reviewed files on main. Never pushes."""
 from subprocess import check_output
 from pathlib import Path

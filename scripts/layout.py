@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Check rectangular blocking studies; optionally build and reopen editable Blender files."""
 import argparse
 import itertools
